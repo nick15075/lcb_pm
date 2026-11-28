@@ -1,0 +1,16 @@
+{
+	"folders": [
+		{
+			"path": "../../css"
+		},
+		{
+			"path": "../../js"
+		},
+		{
+			"path": "../../assets"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "assets"
+	}
+}
